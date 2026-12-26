@@ -22,10 +22,6 @@
   <img src="https://img.shields.io/badge/Location-India-red?style=flat-square" alt="Location" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JAYESHBATRA&color=blueviolet" alt="Profile views" />
-</p>
-
 ---
 
 ## 🎯 Quick Overview
